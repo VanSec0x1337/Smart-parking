@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "1797670674208-2m4mbw",
+    "timestamp": 1797670674208,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670672885-kkr606",
+    "timestamp": 1797670672885,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670669624-78kj2c",
+    "timestamp": 1797670669624,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670668238-qgrvq9",
+    "timestamp": 1797670668238,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670661357-eemho8",
+    "timestamp": 1797670661357,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670660081-y8527u",
+    "timestamp": 1797670660081,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670653775-h1y3g8",
+    "timestamp": 1797670653775,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670651709-cqf3ux",
+    "timestamp": 1797670651709,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670651563-05vo8q",
+    "timestamp": 1797670651563,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670648249-ipxmcg",
+    "timestamp": 1797670648249,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670648101-q3xnu5",
+    "timestamp": 1797670648101,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670644289-1sxfuw",
+    "timestamp": 1797670644289,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670644142-8kb7vc",
+    "timestamp": 1797670644142,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670642019-xrd0j5",
+    "timestamp": 1797670642019,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670641871-t70b10",
+    "timestamp": 1797670641871,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670637893-88d5c6",
+    "timestamp": 1797670637893,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670637146-a05loa",
+    "timestamp": 1797670637146,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670636398-ub07fq",
+    "timestamp": 1797670636398,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670633363-ou8e9b",
+    "timestamp": 1797670633363,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670633363-22po51",
+    "timestamp": 1797670633363,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670632614-3davia",
+    "timestamp": 1797670632614,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670631865-qy7o4r",
+    "timestamp": 1797670631865,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670629582-bxpzyk",
+    "timestamp": 1797670629582,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670629582-bl7fpu",
+    "timestamp": 1797670629582,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670628833-3xojjx",
+    "timestamp": 1797670628833,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670628085-5spbll",
+    "timestamp": 1797670628085,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670627944-fx9nav",
+    "timestamp": 1797670627944,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670623800-xvopjz",
+    "timestamp": 1797670623800,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670623052-74p7ta",
+    "timestamp": 1797670623052,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670622303-a30d73",
+    "timestamp": 1797670622303,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670622161-lrwdg3",
+    "timestamp": 1797670622161,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670615442-8n6fp8",
+    "timestamp": 1797670615442,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670614686-ciw85v",
+    "timestamp": 1797670614686,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670613930-bi7dmn",
+    "timestamp": 1797670613930,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670612218-ey8jux",
+    "timestamp": 1797670612218,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670612072-w9t6vd",
+    "timestamp": 1797670612072,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670607766-1puvlg",
+    "timestamp": 1797670607766,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670607620-xteo2u",
+    "timestamp": 1797670607620,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670604711-46j6wa",
+    "timestamp": 1797670604711,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670604564-4o2h6d",
+    "timestamp": 1797670604564,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670601717-gtjzi0",
+    "timestamp": 1797670601717,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670601571-vbo1ci",
+    "timestamp": 1797670601571,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670554127-4cc8jy",
+    "timestamp": 1797670554127,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670551233-ro3zxm",
+    "timestamp": 1797670551233,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670551086-z3of6o",
+    "timestamp": 1797670551086,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670545418-b2gwvx",
+    "timestamp": 1797670545418,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670545270-kbzx7p",
+    "timestamp": 1797670545270,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670538919-yve198",
+    "timestamp": 1797670538919,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670538771-b13jti",
+    "timestamp": 1797670538771,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670533457-oobhv2",
+    "timestamp": 1797670533457,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670528355-85atqf",
+    "timestamp": 1797670528355,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670527606-fxpheq",
+    "timestamp": 1797670527606,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670526858-9dp66t",
+    "timestamp": 1797670526858,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670523973-7mnc45",
+    "timestamp": 1797670523973,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670523224-nl9o2z",
+    "timestamp": 1797670523224,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670522476-tu9x2j",
+    "timestamp": 1797670522476,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670522334-9dui88",
+    "timestamp": 1797670522334,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670520340-nz4uj0",
+    "timestamp": 1797670520340,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670519592-11rcab",
+    "timestamp": 1797670519592,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670518843-vpeh84",
+    "timestamp": 1797670518843,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670518702-k9n8xq",
+    "timestamp": 1797670518702,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670510048-gtr20u",
+    "timestamp": 1797670510048,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670509300-2cpxtg",
+    "timestamp": 1797670509300,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670508551-idwet6",
+    "timestamp": 1797670508551,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670508409-gcv2mg",
+    "timestamp": 1797670508409,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670506248-i3rycd",
+    "timestamp": 1797670506248,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670505499-mmprv1",
+    "timestamp": 1797670505499,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670504750-8s6y7k",
+    "timestamp": 1797670504750,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670504608-aajtgf",
+    "timestamp": 1797670504608,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670501717-fa681j",
+    "timestamp": 1797670501717,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670500970-60zud7",
+    "timestamp": 1797670500970,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670500219-gc9y9f",
+    "timestamp": 1797670500219,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670497852-qakx8a",
+    "timestamp": 1797670497852,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670497104-08wkwa",
+    "timestamp": 1797670497104,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670496355-c5dxlz",
+    "timestamp": 1797670496355,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670496217-6urbpn",
+    "timestamp": 1797670496217,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670494299-8zitbz",
+    "timestamp": 1797670494299,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670493545-3eth8y",
+    "timestamp": 1797670493545,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670492785-020mye",
+    "timestamp": 1797670492785,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797670491075-idsbqc",
+    "timestamp": 1797670491075,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670490929-ipkpbd",
+    "timestamp": 1797670490929,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670485371-vwlqye",
+    "timestamp": 1797670485371,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670485225-t2kbv7",
+    "timestamp": 1797670485225,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670478143-5ff3x4",
+    "timestamp": 1797670478143,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670477997-pjdyz1",
+    "timestamp": 1797670477997,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670471468-sndto5",
+    "timestamp": 1797670471468,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670470184-47oye3",
+    "timestamp": 1797670470184,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670470039-i34rjp",
+    "timestamp": 1797670470039,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670461599-tumpb3",
+    "timestamp": 1797670461599,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670461451-igafet",
+    "timestamp": 1797670461451,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670454764-56if6o",
+    "timestamp": 1797670454764,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670454615-ni4uhd",
+    "timestamp": 1797670454615,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670448434-9mkpa6",
+    "timestamp": 1797670448434,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670448288-p1zfaz",
+    "timestamp": 1797670448288,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670437929-m3w4kt",
+    "timestamp": 1797670437929,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670437783-291zs8",
+    "timestamp": 1797670437783,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670317068-g5muyn",
+    "timestamp": 1797670317068,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670316920-wfu376",
+    "timestamp": 1797670316920,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670314210-b12kf2",
+    "timestamp": 1797670314210,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670314064-3trwzc",
+    "timestamp": 1797670314064,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670309748-dfogs8",
+    "timestamp": 1797670309748,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670309600-otigez",
+    "timestamp": 1797670309600,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670306295-202m3w",
+    "timestamp": 1797670306295,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670306151-1cf1g7",
+    "timestamp": 1797670306151,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670241263-swcx7p",
+    "timestamp": 1797670241263,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670241117-ne7qeb",
+    "timestamp": 1797670241117,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670225394-48o64z",
+    "timestamp": 1797670225394,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670225249-75phx5",
+    "timestamp": 1797670225249,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670206119-yaaknq",
+    "timestamp": 1797670206119,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670205972-uq4a7r",
+    "timestamp": 1797670205972,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670201324-dlhtuy",
+    "timestamp": 1797670201324,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670201180-dy7ahl",
+    "timestamp": 1797670201180,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670112199-rdflq5",
+    "timestamp": 1797670112199,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670112053-nkiqpk",
+    "timestamp": 1797670112053,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670103992-2e8lsf",
+    "timestamp": 1797670103992,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670103847-p2fax9",
+    "timestamp": 1797670103847,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797670095474-1lckam",
+    "timestamp": 1797670095474,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670095166-nki0mn",
+    "timestamp": 1797670095166,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797670083747-z4mvpt",
+    "timestamp": 1797670083747,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797670083603-m02b0m",
+    "timestamp": 1797670083603,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797394196416-5aw3al",
+    "timestamp": 1797394196416,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797394196270-jqg58n",
+    "timestamp": 1797394196270,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797394191215-z3b5m9",
+    "timestamp": 1797394191215,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797394191061-qzcejd",
+    "timestamp": 1797394191061,
+    "type": "keluar",
+    "activity": "Kendaraan keluar",
+    "sensorStatus": "Sensor keluar terdeteksi",
+    "description": "Kendaraan keluar terdeteksi oleh sensor infrared keluar."
+  },
+  {
+    "id": "1797394189448-9t8zxk",
+    "timestamp": 1797394189448,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394188669-i48z6n",
+    "timestamp": 1797394188669,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394187923-5inglq",
+    "timestamp": 1797394187923,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394187923-h5q1zd",
+    "timestamp": 1797394187923,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797394128736-h40jce",
+    "timestamp": 1797394128736,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394127989-76wmad",
+    "timestamp": 1797394127989,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394127242-7uk9sj",
+    "timestamp": 1797394127242,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394127102-62arjh",
+    "timestamp": 1797394127102,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797394121858-tr2l7z",
+    "timestamp": 1797394121858,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394121111-rov0oa",
+    "timestamp": 1797394121111,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394120364-2dij4m",
+    "timestamp": 1797394120364,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394120224-hua3hr",
+    "timestamp": 1797394120224,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797394108814-sis5yv",
+    "timestamp": 1797394108814,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394108060-xtdrom",
+    "timestamp": 1797394108060,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394107306-b81l42",
+    "timestamp": 1797394107306,
+    "type": "full",
+    "activity": "Parkiran penuh",
+    "sensorStatus": "Buzzer aktif",
+    "description": "Buzzer aktif sebagai indikator kondisi parkir penuh."
+  },
+  {
+    "id": "1797394105596-qplzfh",
+    "timestamp": 1797394105596,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797394105452-hw10bk",
+    "timestamp": 1797394105452,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797394095999-uc4h1d",
+    "timestamp": 1797394095999,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797394095854-1om85l",
+    "timestamp": 1797394095854,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797394091801-vt993v",
+    "timestamp": 1797394091801,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797394091663-c4zg8t",
+    "timestamp": 1797394091663,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797394087103-yrjfww",
+    "timestamp": 1797394087103,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797394086958-ty706a",
+    "timestamp": 1797394086958,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  },
+  {
+    "id": "1797392899690-1pfhnm",
+    "timestamp": 1797392899690,
+    "type": "gate",
+    "activity": "Palang terbuka",
+    "sensorStatus": "Palang terbuka",
+    "description": "Palang otomatis terbuka."
+  },
+  {
+    "id": "1797392899545-gd3tla",
+    "timestamp": 1797392899545,
+    "type": "masuk",
+    "activity": "Kendaraan masuk",
+    "sensorStatus": "Sensor masuk terdeteksi",
+    "description": "Kendaraan masuk terdeteksi oleh sensor infrared masuk."
+  }
+]
